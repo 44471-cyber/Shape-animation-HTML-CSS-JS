@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    overflow: hidden;
+    font-family: Monospace;
+}
+.separation {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+h2 {
+    padding: 0;
+    top: -100px;
+    width: auto;
+    box-sizing: border-box;
+    font-size: 4.75rem;
+    background-image: linear-gradient(0.25turn, darkblue, crimson, gold, purple, green);
+    color: transparent;
+    background-clip: text;
+    -webkit-text-stroke: 0.05rem white;
+    text-transform: uppercase;
+    position: relative;
+}
+button {
+    background-image: linear-gradient(0.25turn, darkblue, crimson, gold, purple, green);
+    font-family: Monospace;
+    cursor: pointer;
+    position: relative;
+    top: 140px;
+}
+footer {
+    margin-top: 150px;
+    color: white;
+    text-align: center;
+}
+.loader, .loader span {
+    width: 10em;
+    height: 10em;
+    border: 0.25em solid white;
+    font-size: 10px;
+    position: absolute;
+    mix-blend-mode: screen;
+}
+.loader {
+    background-color: gold;
+    animation: rotating 2s linear infinite;
+}
+@keyframes rotating {
+    to {
+        transform: rotate(1turn);
+    }
+}
+.loader span {
+    animation: de-rotating 4s linear infinite;
+}
+@keyframes de-rotating {
+    from, to {
+        transform: rotate(0deg) scale(0.6);
+    }
+    50% {
+        transform: rotate(-180deg) scale(1.2);
+    }
+}
+.loader span:nth-child(1) {
+    top: 5em;
+    left: 5em;
+    background-color: crimson;
+}
+.loader span:nth-child(2) {
+    top: -5em;
+    left: 5em;
+    background-color: darkblue;
+}
+.loader span:nth-child(3) {
+    top: 5em;
+    left: -5em;
+    background-color: purple;
+}
+.loader span:nth-child(4) {
+    top: -5em;
+    left: -5em;
+    background-color: green;
+}
